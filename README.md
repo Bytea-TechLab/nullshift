@@ -19,13 +19,18 @@
 
 **NULL//SHIFT** é um jogo de luta 1v1 sci-fi desenvolvido em **TypeScript + HTML5 Canvas** sem spritesheets externos ou arquivos de áudio pesados — toda a renderização pixel art esquelética e toda a trilha sonora/SFX são geradas proceduralmente em tempo real.
 
-- **Jogue Online:** `TODO_PREENCHER` *(link da versão web hospedada)*
+- **Jogue Online:** Em breve em [byteatechlab.com.br](https://byteatechlab.com.br) *(pacote web portável disponível em [Releases](https://github.com/Bytea-TechLab/nullshift/releases))*
 - **Download Desktop (Windows / Linux / macOS):** [Releases no GitHub](https://github.com/Bytea-TechLab/nullshift/releases)
 - **Estúdio:** [Bytea TechLab](https://byteatechlab.com.br)
 
 ### Capturas de Tela
 
-> `TODO_PREENCHER`: substitua ou complemente com capturas adicionais após publicar. Imagens de divulgação iniciais disponíveis em [`press/`](press/).
+<p align="center">
+  <img src="press/screenshot-combat-desktop.png" alt="NULL//SHIFT Combate Desktop" width="48%" />
+  <img src="press/screenshot-hud-v4.png" alt="NULL//SHIFT HUD v4.0" width="48%" />
+</p>
+
+Mais materiais de divulgação e concept art estão disponíveis em [`press/`](press/).
 
 ---
 
@@ -179,7 +184,7 @@ NULLSHIFT/
 - **Licença:** [MIT License](LICENSE) — Copyright (c) 2026 Mateus Felipe Mendes Cordeiro (Bytea TechLab).
 - **Autor:** Mateus Felipe Mendes Cordeiro (Mateus Mendes) — [Bytea TechLab](https://byteatechlab.com.br)
 - **Desenvolvimento:** criado por Mateus Mendes / Bytea TechLab com desenvolvimento assistido por IA (Antigravity e Claude). Concept art dos lutadores produzida com Nano Banana 3. Veja [CREDITS.md](CREDITS.md).
-- **Contato:** `TODO_PREENCHER`
+- **Contato:** [byteatechlab.com.br](https://byteatechlab.com.br) | [GitHub Issues](https://github.com/Bytea-TechLab/nullshift/issues)
 
 ---
 

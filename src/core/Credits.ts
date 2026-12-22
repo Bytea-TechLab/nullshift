@@ -13,7 +13,7 @@ export const PROJECT_CREDITS = {
   websiteDisplay: 'byteatechlab.com.br',
   websiteUrl: 'https://byteatechlab.com.br',
   repositoryUrl: 'https://github.com/Bytea-TechLab/nullshift',
-  contactEmail: 'TODO_PREENCHER',
+  contactEmail: 'https://byteatechlab.com.br',
   licenseName: 'MIT',
   aiDevelopmentNote: 'Desenvolvido por Mateus Mendes / Bytea TechLab com desenvolvimento assistido por IA (Antigravity e Claude).',
   conceptArtNote: 'Concept art dos lutadores produzida com Nano Banana 3.',

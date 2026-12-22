@@ -6,7 +6,7 @@
 - **Estúdio / Marca:** Bytea TechLab
 - **Site oficial:** https://byteatechlab.com.br
 - **Repositório:** https://github.com/Bytea-TechLab/nullshift
-- **Contato:** TODO_PREENCHER
+- **Contato:** https://byteatechlab.com.br (ou [GitHub Issues](https://github.com/Bytea-TechLab/nullshift/issues))
 - **Licença:** MIT (`LICENSE`)
 
 ## Desenvolvimento & Arte

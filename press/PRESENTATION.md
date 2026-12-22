@@ -15,7 +15,7 @@ Textos prontos para uso na página de apresentação do **NULL//SHIFT** em [byte
 - **Tecnologias:** TypeScript, HTML5 Canvas, Vite, Web Audio API, Vitest, Electron
 - **Licença:** MIT (Código Aberto)
 - **Site Oficial:** https://byteatechlab.com.br
-- **Jogue Online:** `TODO_PREENCHER`
+- **Jogue Online:** Em breve em https://byteatechlab.com.br (pacote web disponível nas Releases)
 - **Repositório GitHub:** https://github.com/Bytea-TechLab/nullshift
 - **Download Desktop:** https://github.com/Bytea-TechLab/nullshift/releases
 

@@ -56,7 +56,7 @@ Ao rodar `git push` pela primeira vez, uma janela oficial do GitHub abrirá no n
 
 ## 3. Enviar o Código para o GitHub (Primeiro Push)
 
-> Antes de subir, substitua os marcadores `TODO_PREENCHER` pelo endereço real do seu repositório (ex.: `https://github.com/SEU_USUARIO/nullshift`) em `package.json`, `README.md`, `src/core/Credits.ts`, `CREDITS.md` e `press/PRESENTATION.md`.
+> As URLs do repositório `https://github.com/Bytea-TechLab/nullshift` já estão configuradas em `package.json`, `README.md`, `src/core/Credits.ts`, `CREDITS.md` e `press/PRESENTATION.md`. Assim que publicar a hospedagem online, basta atualizar o link de "Jogue Online" nesses arquivos.
 
 ### Opção A — Usando o GitHub CLI (`gh`, mais simples)
 Na pasta `c:\Users\freef\Pastas\NULLSHIFT`:
@@ -122,7 +122,7 @@ Consulte o passo a passo completo em [`DEPLOY.md`](DEPLOY.md) — ambos oferecem
 
 ## 7. Checklist Pós-Publicação
 
-- [ ] Todos os marcadores `TODO_PREENCHER` foram substituídos pelas URLs reais.
+- [ ] Link da versão online atualizado no `README.md` e em `press/PRESENTATION.md` após o deploy.
 - [ ] A aba **Actions** do GitHub mostrou o workflow `CI` verde (testes + build).
 - [ ] A Release `v4.0.0` contém o `.zip` web, os executáveis e o `SHA256SUMS.txt`.
 - [ ] A versão online abre em aba anônima no PC e no celular sem erros no console (`F12`).
