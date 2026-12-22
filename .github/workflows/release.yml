@@ -1,0 +1,132 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-web:
+    name: Pacote Web Portável
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Rodar testes
+        run: npm test -- --run
+
+      - name: Gerar pacote web (.zip)
+        run: npm run build:web
+
+      - name: Enviar artefato web
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-bundle
+          path: |
+            release/NULL-SHIFT-*-web.zip
+
+  build-desktop:
+    name: Executável Desktop (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+
+    steps:
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Build web para empacotamento
+        run: npm run build
+
+      - name: Empacotar Windows
+        if: matrix.os == 'windows-latest'
+        run: npx electron-builder --win --publish never
+
+      - name: Empacotar Linux
+        if: matrix.os == 'ubuntu-latest'
+        run: npx electron-builder --linux --publish never
+
+      - name: Empacotar macOS
+        if: matrix.os == 'macos-latest'
+        run: npx electron-builder --mac --publish never
+
+      - name: Enviar artefatos desktop
+        uses: actions/upload-artifact@v4
+        with:
+          name: desktop-${{ matrix.os }}
+          path: |
+            release/desktop/*.exe
+            release/desktop/*.AppImage
+            release/desktop/*.tar.gz
+            release/desktop/*.dmg
+            release/desktop/*.zip
+          if-no-files-found: warn
+
+  publish-release:
+    name: Publicar GitHub Release
+    needs: [build-web, build-desktop]
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
+      - name: Baixar artefatos
+        uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          merge-multiple: true
+
+      - name: Gerar checksums SHA-256
+        working-directory: artifacts
+        run: |
+          sha256sum * > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Extrair notas do CHANGELOG.md
+        id: changelog
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          awk -v ver="$TAG" '
+            $0 ~ "^## \\[" ver "\\]" { found=1; next }
+            found && /^## \[/ { exit }
+            found { print }
+          ' CHANGELOG.md > release_notes.md
+          if [ ! -s release_notes.md ]; then
+            echo "Release ${GITHUB_REF_NAME} do NULL//SHIFT (Bytea TechLab)." > release_notes.md
+          fi
+          echo "" >> release_notes.md
+          echo "> **Aviso de segurança (Windows/macOS):** os executáveis não possuem assinatura digital paga. Verifique a integridade usando \`SHA256SUMS.txt\`." >> release_notes.md
+
+      - name: Criar Release no GitHub
+        uses: softprops/action-gh-release@v2
+        with:
+          body_path: release_notes.md
+          files: artifacts/*
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#03050c" />
+
+    <title>NULL//SHIFT — Jogo de Luta Sci-Fi 1v1 | Bytea TechLab</title>
+    <meta name="description" content="NULL//SHIFT é um jogo de luta sci-fi 1v1 e Arcade em 60Hz determinístico com animação esquelética 2D, 4 lutadores únicos, Overdrives e áudio procedural. Criado por Mateus Mendes / Bytea TechLab." />
+    <meta name="author" content="Mateus Felipe Mendes Cordeiro (Bytea TechLab)" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Open Graph / Social Share -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="NULL//SHIFT — Jogo de Luta Sci-Fi 1v1 | Bytea TechLab" />
+    <meta property="og:description" content="Duelos táticos 1v1 em 60Hz, 4 lutadores distintos, Modo Arcade com chefe final e áudio procedural. Por Mateus Mendes / Bytea TechLab." />
+    <meta property="og:image" content="./og-share.svg" />
+    <meta property="og:url" content="https://byteatechlab.com.br" />
+    <meta property="og:site_name" content="Bytea TechLab" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NULL//SHIFT — Jogo de Luta Sci-Fi 1v1 | Bytea TechLab" />
+    <meta name="twitter:description" content="Jogo de luta sci-fi 1v1 no navegador e desktop por Mateus Mendes / Bytea TechLab." />
+    <meta name="twitter:image" content="./og-share.svg" />
+  </head>
+  <body>
+    <div id="loading-screen" style="position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#03050c;color:#00f3ff;font-family:'Courier New',monospace;text-align:center;padding:24px;">
+      <div style="font-size:28px;font-weight:900;letter-spacing:3px;text-shadow:0 0 14px #00f3ff;">NULL//SHIFT</div>
+      <div id="loading-status" style="margin-top:10px;font-size:12px;color:#88bbee;">CARREGANDO MOTOR DE COMBATE 60Hz...</div>
+      <div style="margin-top:18px;font-size:10px;color:#4a6380;">Bytea TechLab • byteatechlab.com.br</div>
+    </div>
+
+    <div id="game-container">
+      <canvas id="game-canvas"></canvas>
+    </div>
+
+    <noscript>
+      <div style="position:fixed;inset:0;z-index:300;background:#03050c;color:#ffffff;display:flex;align-items:center;justify-content:center;font-family:monospace;padding:24px;text-align:center;">
+        NULL//SHIFT requer JavaScript e suporte a HTML5 Canvas para rodar. Ative o JavaScript ou utilize um navegador moderno.
+      </div>
+    </noscript>
+
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>
