@@ -6,7 +6,7 @@
 
 **Jogo de luta sci-fi 1v1 com simulação determinística a 60 Hz, animação esquelética 2D procedural e áudio sintetizado via Web Audio API.**
 
-[![CI](https://github.com/TODO_PREENCHER/actions/workflows/ci.yml/badge.svg)](https://github.com/TODO_PREENCHER/actions/workflows/ci.yml)
+[![CI](https://github.com/Bytea-TechLab/nullshift/actions/workflows/ci.yml/badge.svg)](https://github.com/Bytea-TechLab/nullshift/actions/workflows/ci.yml)
 [![Licença: MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-00e5ff.svg)](LICENSE)
 [![Versão](https://img.shields.io/badge/Vers%C3%A3o-4.0.0-ff1744.svg)](CHANGELOG.md)
 [![Bytea TechLab](https://img.shields.io/badge/Bytea%20TechLab-byteatechlab.com.br-7c4dff.svg)](https://byteatechlab.com.br)
@@ -20,7 +20,7 @@
 **NULL//SHIFT** é um jogo de luta 1v1 sci-fi desenvolvido em **TypeScript + HTML5 Canvas** sem spritesheets externos ou arquivos de áudio pesados — toda a renderização pixel art esquelética e toda a trilha sonora/SFX são geradas proceduralmente em tempo real.
 
 - **Jogue Online:** `TODO_PREENCHER` *(link da versão web hospedada)*
-- **Download Desktop (Windows / Linux / macOS):** `TODO_PREENCHER` *(página de Releases no GitHub)*
+- **Download Desktop (Windows / Linux / macOS):** [Releases no GitHub](https://github.com/Bytea-TechLab/nullshift/releases)
 - **Estúdio:** [Bytea TechLab](https://byteatechlab.com.br)
 
 ### Capturas de Tela

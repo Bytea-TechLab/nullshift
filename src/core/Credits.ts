@@ -12,7 +12,7 @@ export const PROJECT_CREDITS = {
   studioName: 'Bytea TechLab',
   websiteDisplay: 'byteatechlab.com.br',
   websiteUrl: 'https://byteatechlab.com.br',
-  repositoryUrl: 'TODO_PREENCHER',
+  repositoryUrl: 'https://github.com/Bytea-TechLab/nullshift',
   contactEmail: 'TODO_PREENCHER',
   licenseName: 'MIT',
   aiDevelopmentNote: 'Desenvolvido por Mateus Mendes / Bytea TechLab com desenvolvimento assistido por IA (Antigravity e Claude).',

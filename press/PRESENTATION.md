@@ -16,8 +16,8 @@ Textos prontos para uso na página de apresentação do **NULL//SHIFT** em [byte
 - **Licença:** MIT (Código Aberto)
 - **Site Oficial:** https://byteatechlab.com.br
 - **Jogue Online:** `TODO_PREENCHER`
-- **Repositório GitHub:** `TODO_PREENCHER`
-- **Download Desktop:** `TODO_PREENCHER`
+- **Repositório GitHub:** https://github.com/Bytea-TechLab/nullshift
+- **Download Desktop:** https://github.com/Bytea-TechLab/nullshift/releases
 
 ---
 

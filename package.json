@@ -10,10 +10,10 @@
   "homepage": "https://byteatechlab.com.br",
   "repository": {
     "type": "git",
-    "url": "TODO_PREENCHER"
+    "url": "https://github.com/Bytea-TechLab/nullshift.git"
   },
   "bugs": {
-    "url": "TODO_PREENCHER"
+    "url": "https://github.com/Bytea-TechLab/nullshift/issues"
   },
   "keywords": [
     "fighting-game",
