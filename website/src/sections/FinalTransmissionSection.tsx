@@ -44,13 +44,11 @@ export function FinalTransmissionSection() {
 
         <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: 14 }}>
           <a
-            href={PROJECT_META.releasesUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={PROJECT_META.downloadWinSetupUrl}
             className="btn btn-primary"
           >
             <Download size={18} />
-            Baixar v{PROJECT_META.version}
+            Baixar Windows v{PROJECT_META.version} (.exe)
           </a>
           <a
             href={PROJECT_META.repoUrl}

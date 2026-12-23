@@ -85,6 +85,16 @@ export const PROJECT_META = {
   studioGithubUrl: 'https://github.com/Bytea-TechLab',
   repoUrl: 'https://github.com/Bytea-TechLab/nullshift',
   releasesUrl: 'https://github.com/Bytea-TechLab/nullshift/releases',
+  downloadWinSetupUrl:
+    'https://github.com/Bytea-TechLab/nullshift/releases/download/v4.0.0/NULL-SHIFT-v4.0.0-windows-setup.exe',
+  downloadWinPortableUrl:
+    'https://github.com/Bytea-TechLab/nullshift/releases/download/v4.0.0/NULL-SHIFT-v4.0.0-windows-portable.exe',
+  downloadLinuxUrl:
+    'https://github.com/Bytea-TechLab/nullshift/releases/download/v4.0.0/NULL-SHIFT-v4.0.0-linux.AppImage',
+  downloadWebZipUrl:
+    'https://github.com/Bytea-TechLab/nullshift/releases/download/v4.0.0/NULL-SHIFT-v4.0.0-web.zip',
+  downloadSha256Url:
+    'https://github.com/Bytea-TechLab/nullshift/releases/download/v4.0.0/SHA256SUMS.txt',
   changelogUrl: 'https://github.com/Bytea-TechLab/nullshift/blob/main/CHANGELOG.md',
   issuesUrl: 'https://github.com/Bytea-TechLab/nullshift/issues',
   tickRate: '60 Hz Determinístico',

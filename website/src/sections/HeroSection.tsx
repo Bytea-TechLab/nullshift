@@ -32,13 +32,13 @@ export function HeroSection() {
           </p>
 
           <div className="hero-cta-row">
-            <a href="#download" className="btn btn-primary">
+            <a href={PROJECT_META.downloadWinSetupUrl} className="btn btn-primary">
               <Download size={18} />
-              Play &amp; Download
+              Baixar Windows (.exe)
             </a>
-            <a href="#overview" className="btn btn-outline">
+            <a href="#download" className="btn btn-outline">
               <Compass size={18} />
-              Explore the Game
+              Todos os Downloads
             </a>
             <a
               href={PROJECT_META.repoUrl}

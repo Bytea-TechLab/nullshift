@@ -112,17 +112,41 @@ export function DownloadCenterSection() {
               </p>
             </div>
 
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
               <a
-                href={PROJECT_META.releasesUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={PROJECT_META.downloadWinSetupUrl}
                 className="btn btn-primary"
-                style={{ flex: 1 }}
+                style={{ width: '100%' }}
               >
                 <Download size={17} />
-                Acessar Releases
+                Baixar Instalador Windows (.exe)
               </a>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+                <a
+                  href={PROJECT_META.downloadWinPortableUrl}
+                  className="btn btn-outline"
+                  style={{ flex: 1, padding: '11px 16px', fontSize: '0.8rem' }}
+                >
+                  <Download size={15} />
+                  Portátil (.exe)
+                </a>
+                <a
+                  href={PROJECT_META.downloadLinuxUrl}
+                  className="btn btn-outline"
+                  style={{ flex: 1, padding: '11px 16px', fontSize: '0.8rem' }}
+                >
+                  <Download size={15} />
+                  Linux (.AppImage)
+                </a>
+              </div>
+              <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8, fontFamily: 'var(--font-mono)', fontSize: '0.74rem', color: 'var(--text-muted)', paddingTop: 4 }}>
+                <a href={PROJECT_META.downloadSha256Url} style={{ color: 'var(--accent-cyan)' }}>
+                  SHA256SUMS.txt ↗
+                </a>
+                <a href={PROJECT_META.releasesUrl} target="_blank" rel="noopener noreferrer">
+                  Ver página de Releases ↗
+                </a>
+              </div>
             </div>
           </article>
 
@@ -194,22 +218,21 @@ npm run dev`}
 
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
               <a
-                href={PROJECT_META.repoUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={PROJECT_META.downloadWebZipUrl}
                 className="btn btn-danger"
                 style={{ flex: 1 }}
               >
-                <FileCode2 size={17} />
-                View Source
+                <Download size={17} />
+                Baixar Web (.zip)
               </a>
               <a
-                href={PROJECT_META.changelogUrl}
+                href={PROJECT_META.repoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-outline"
               >
-                Changelog <ExternalLink size={15} />
+                <FileCode2 size={16} />
+                View Source
               </a>
             </div>
           </article>
