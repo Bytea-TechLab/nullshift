@@ -1,0 +1,29 @@
+{
+  "name": "nullshift-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official promotional website for NULL//SHIFT — 1v1 Sci-Fi Fighting Game developed by Bytea TechLab.",
+  "author": {
+    "name": "Mateus Felipe Mendes Cordeiro (Bytea TechLab)",
+    "url": "https://byteatechlab.com.br"
+  },
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "tsc && vite build",
+    "preview": "vite preview --port 4174"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}

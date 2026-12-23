@@ -19,7 +19,7 @@ export class TouchOverlay {
 
   private detectTouchDevice(): void {
     if (typeof window !== 'undefined') {
-      const hasTouch = 'ontouchstart' in window || (navigator && navigator.maxTouchPoints > 0);
+      const hasTouch = 'ontouchstart' in window || (typeof navigator !== 'undefined' && navigator.maxTouchPoints > 0);
       if (hasTouch) {
         this.setVisible(true);
       }
